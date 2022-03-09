@@ -5,6 +5,7 @@
   ```bash
 "plugins"
 "using vim-plug as a plugin manager: https://bit.ly/2EFJHCX"
+"Install Using `curl -fLo ~/.vim/autoload/plug.vim --create-dirs https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim`"
 call plug#begin('~/.vim/plugged')
 "Sidebar file explorer"
 Plug 'scrooloose/nerdtree'
