@@ -28,7 +28,8 @@ call plug#end()
 "Python"
 Plug 'davidhalter/jedi-vim'
 Plug 'pycqa/pylint'
-
+"Themes"
+Plug 'neozenith/estilo-xoria256'
 "use 2 spaces instead of tabs"
 set expandtab
 set shiftwidth=2
