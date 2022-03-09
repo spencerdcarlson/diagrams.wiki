@@ -57,3 +57,11 @@ let g:previm_open_cmd = 'open -a Safari'
 ```
 </details>
 
+```bash
+# install vim-plug
+curl -fLo ~/.vim/autoload/plug.vim --create-dirs \
+  https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
+# Reload ~/.vimrc
+vim ~/.vimrc
+:PlugInstall
+```
